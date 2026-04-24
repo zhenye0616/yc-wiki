@@ -1,0 +1,12 @@
+.DS_Store
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+Thumbs.db

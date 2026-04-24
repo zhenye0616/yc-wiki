@@ -1,0 +1,47 @@
+/* YC Wiki topic colors — auto-generated from .manifest.json topics */
+/* Each page has `cssclasses: [topic-<slug>]` in its frontmatter. */
+
+.topic-ai-era { --topic-color: hsl(250, 65%, 55%); --topic-color-soft: hsl(250, 65%, 85%); }
+.topic-founder-fundamentals { --topic-color: hsl(20, 65%, 55%); --topic-color-soft: hsl(20, 65%, 85%); }
+.topic-go-to-market { --topic-color: hsl(140, 65%, 55%); --topic-color-soft: hsl(140, 65%, 85%); }
+.topic-fundraising { --topic-color: hsl(45, 65%, 55%); --topic-color-soft: hsl(45, 65%, 85%); }
+.topic-growth-and-metrics { --topic-color: hsl(195, 65%, 55%); --topic-color-soft: hsl(195, 65%, 85%); }
+.topic-people-and-ops { --topic-color: hsl(320, 65%, 55%); --topic-color-soft: hsl(320, 65%, 85%); }
+
+/* Accent: colored top border + tinted H1 */
+.markdown-preview-view.topic-ai-era h1 { color: var(--topic-color); border-bottom: 2px solid var(--topic-color); padding-bottom: 0.2em; }
+.markdown-preview-view.topic-founder-fundamentals h1 { color: var(--topic-color); border-bottom: 2px solid var(--topic-color); padding-bottom: 0.2em; }
+.markdown-preview-view.topic-go-to-market h1 { color: var(--topic-color); border-bottom: 2px solid var(--topic-color); padding-bottom: 0.2em; }
+.markdown-preview-view.topic-fundraising h1 { color: var(--topic-color); border-bottom: 2px solid var(--topic-color); padding-bottom: 0.2em; }
+.markdown-preview-view.topic-growth-and-metrics h1 { color: var(--topic-color); border-bottom: 2px solid var(--topic-color); padding-bottom: 0.2em; }
+.markdown-preview-view.topic-people-and-ops h1 { color: var(--topic-color); border-bottom: 2px solid var(--topic-color); padding-bottom: 0.2em; }
+
+/* Top accent bar (reading + live-preview) */
+.markdown-source-view.mod-cm6.topic-ai-era .cm-content::before,
+.markdown-preview-view.topic-ai-era::before { content: ''; display: block; height: 4px; background: var(--topic-color); margin-bottom: 1em; }
+.markdown-source-view.mod-cm6.topic-founder-fundamentals .cm-content::before,
+.markdown-preview-view.topic-founder-fundamentals::before { content: ''; display: block; height: 4px; background: var(--topic-color); margin-bottom: 1em; }
+.markdown-source-view.mod-cm6.topic-go-to-market .cm-content::before,
+.markdown-preview-view.topic-go-to-market::before { content: ''; display: block; height: 4px; background: var(--topic-color); margin-bottom: 1em; }
+.markdown-source-view.mod-cm6.topic-fundraising .cm-content::before,
+.markdown-preview-view.topic-fundraising::before { content: ''; display: block; height: 4px; background: var(--topic-color); margin-bottom: 1em; }
+.markdown-source-view.mod-cm6.topic-growth-and-metrics .cm-content::before,
+.markdown-preview-view.topic-growth-and-metrics::before { content: ''; display: block; height: 4px; background: var(--topic-color); margin-bottom: 1em; }
+.markdown-source-view.mod-cm6.topic-people-and-ops .cm-content::before,
+.markdown-preview-view.topic-people-and-ops::before { content: ''; display: block; height: 4px; background: var(--topic-color); margin-bottom: 1em; }
+
+/* Subtle wikilink tint on hover */
+.topic-ai-era a.internal-link:hover { background-color: var(--topic-color-soft); color: var(--topic-color); }
+.topic-founder-fundamentals a.internal-link:hover { background-color: var(--topic-color-soft); color: var(--topic-color); }
+.topic-go-to-market a.internal-link:hover { background-color: var(--topic-color-soft); color: var(--topic-color); }
+.topic-fundraising a.internal-link:hover { background-color: var(--topic-color-soft); color: var(--topic-color); }
+.topic-growth-and-metrics a.internal-link:hover { background-color: var(--topic-color-soft); color: var(--topic-color); }
+.topic-people-and-ops a.internal-link:hover { background-color: var(--topic-color-soft); color: var(--topic-color); }
+
+/* Tag pills by topic */
+a.tag[href="#topic/ai-era"] { background-color: hsl(250, 65%, 55%) !important; color: white !important; }
+a.tag[href="#topic/founder-fundamentals"] { background-color: hsl(20, 65%, 55%) !important; color: white !important; }
+a.tag[href="#topic/go-to-market"] { background-color: hsl(140, 65%, 55%) !important; color: white !important; }
+a.tag[href="#topic/fundraising"] { background-color: hsl(45, 65%, 55%) !important; color: white !important; }
+a.tag[href="#topic/growth-and-metrics"] { background-color: hsl(195, 65%, 55%) !important; color: white !important; }
+a.tag[href="#topic/people-and-ops"] { background-color: hsl(320, 65%, 55%) !important; color: white !important; }

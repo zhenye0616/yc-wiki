@@ -1,0 +1,1247 @@
+{
+  "_meta": {
+    "generated": "2026-04-22",
+    "operation": "first-pass ingest",
+    "source_folders": [
+      "ai-startup-school/",
+      "startup-school/"
+    ],
+    "totals": {
+      "sources": 42,
+      "entities": 27,
+      "concepts": 32,
+      "analyses": 3
+    },
+    "notes": "First-pass (102 pages) + second-pass enrichment (windsurf demoted; ~70 cross-links added; 3 analyses pages)."
+  },
+  "sources/karpathy-software-3.md": {
+    "title": "Andrej Karpathy: Software Is Changing (Again)",
+    "link": "karpathy-software-3",
+    "summary": "Software 1.0/2.0/3.0 paradigm shift; LLMs as new OS; partial autonomy over full agents",
+    "aliases": [
+      "Karpathy Software 3",
+      "Software Is Changing Again",
+      "Andrej Karpathy"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy",
+    "raw": "ai-startup-school/raw/Andrej_Karpathy_Software_Is_Changing_Again__LCEmiRjPEtQ.txt",
+    "speaker": "Andrej Karpathy (ex-Tesla, ex-OpenAI)",
+    "youtube": "https://www.youtube.com/watch?v=LCEmiRjPEtQ"
+  },
+  "sources/musk-superintelligence.md": {
+    "title": "Elon Musk: Digital Superintelligence, Multiplanetary Life, How to Be Useful",
+    "link": "musk-superintelligence",
+    "summary": "Musk on AGI timelines, Mars, and framing one's career around being maximally useful",
+    "aliases": [
+      "Musk Superintelligence",
+      "Elon Musk"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models",
+    "raw": "ai-startup-school/raw/Elon_Musk_Digital_Superintelligence_Multiplanetary_Life_How_to_Be_Useful__cFIlta1GkiE.txt",
+    "speaker": "Elon Musk (Tesla, SpaceX, xAI)",
+    "youtube": "https://www.youtube.com/watch?v=cFIlta1GkiE"
+  },
+  "sources/altman-future-openai.md": {
+    "title": "Sam Altman: The Future of OpenAI, ChatGPT's Origins, and Building AI Hardware",
+    "link": "altman-future-openai",
+    "summary": "Origin of ChatGPT, OpenAI's roadmap, hardware ambitions, advice to founders in the AI era",
+    "aliases": [
+      "Altman Future OpenAI",
+      "Sam Altman Interview"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy",
+    "raw": "ai-startup-school/raw/Sam_Altman_The_Future_of_OpenAI_ChatGPT_s_Origins_and_Building_AI_Hardware__V979Wd1gmTU.txt",
+    "speaker": "Sam Altman (OpenAI)",
+    "youtube": "https://www.youtube.com/watch?v=V979Wd1gmTU"
+  },
+  "sources/andrew-ng-building-faster.md": {
+    "title": "Andrew Ng: Building Faster with AI",
+    "link": "andrew-ng-building-faster",
+    "summary": "Speed as the dominant advantage in the AI era; rapid prototyping, AI-assisted coding, execution",
+    "aliases": [
+      "Andrew Ng Building Faster",
+      "Andrew Ng"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy",
+    "raw": "ai-startup-school/raw/Andrew_Ng_Building_Faster_with_AI__RNJCfif1dPY.txt",
+    "speaker": "Andrew Ng (DeepLearning.AI, Landing AI)",
+    "youtube": "https://www.youtube.com/watch?v=RNJCfif1dPY"
+  },
+  "sources/idea-to-650m-exit.md": {
+    "title": "From Idea to $650M Exit: Lessons in Building AI Startups",
+    "link": "idea-to-650m-exit",
+    "summary": "Founder retrospective on scaling and selling an AI startup; idea evolution, hiring, distribution",
+    "aliases": [
+      "Idea To 650M Exit",
+      "650M Exit"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy",
+    "raw": "ai-startup-school/raw/From_Idea_to_650M_Exit_Lessons_in_Building_AI_Startups__l0h3nAW13ao.txt",
+    "speaker": "Founder retrospective (AI startup exit)",
+    "youtube": "https://www.youtube.com/watch?v=l0h3nAW13ao"
+  },
+  "sources/fei-fei-li-spatial-intelligence.md": {
+    "title": "Fei-Fei Li: Spatial Intelligence is the Next Frontier in AI",
+    "link": "fei-fei-li-spatial-intelligence",
+    "summary": "Beyond language: the case for 3D/spatial reasoning as the next frontier; World Labs thesis",
+    "aliases": [
+      "Fei-Fei Li Spatial Intelligence",
+      "Fei-Fei Li"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Research Science",
+    "raw": "ai-startup-school/raw/Fei-Fei_Li_Spatial_Intelligence_is_the_Next_Frontier_in_AI___PioN-CpOP0.txt",
+    "speaker": "Fei-Fei Li (Stanford, World Labs)",
+    "youtube": "https://www.youtube.com/watch?v=_PioN-CpOP0"
+  },
+  "sources/nadella-microsoft-ai-bets.md": {
+    "title": "Satya Nadella: Microsoft's AI Bets, Hyperscaling, Quantum Computing Breakthroughs",
+    "link": "nadella-microsoft-ai-bets",
+    "summary": "Microsoft's AI strategy, hyperscale infra investment, quantum progress, enterprise platform view",
+    "aliases": [
+      "Nadella Microsoft AI Bets",
+      "Satya Nadella"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Infra & Compute",
+    "raw": "ai-startup-school/raw/Satya_Nadella_Microsoft_s_AI_Bets_Hyperscaling_Quantum_Computing_Breakthroughs__AUUZuzVHKdo.txt",
+    "speaker": "Satya Nadella (Microsoft CEO)",
+    "youtube": "https://www.youtube.com/watch?v=AUUZuzVHKdo"
+  },
+  "sources/chollet-how-we-get-agi.md": {
+    "title": "Fran\u00e7ois Chollet: How We Get To AGI",
+    "link": "chollet-how-we-get-agi",
+    "summary": "Scaling limits, ARC-AGI benchmark, reasoning vs memorization, path to general intelligence",
+    "aliases": [
+      "Chollet How We Get AGI",
+      "Fran\u00e7ois Chollet"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Research Science",
+    "raw": "ai-startup-school/raw/Fran_ois_Chollet_How_We_Get_To_AGI__5QcCeSsNRks.txt",
+    "speaker": "Fran\u00e7ois Chollet (Keras creator, Ndea)",
+    "youtube": "https://www.youtube.com/watch?v=5QcCeSsNRks"
+  },
+  "sources/aravind-agentic-search.md": {
+    "title": "Aravind Srinivas: Perplexity's Race to Build Agentic Search",
+    "link": "aravind-agentic-search",
+    "summary": "Agentic search architecture, competing with Google, speed + accuracy + brand as moats",
+    "aliases": [
+      "Aravind Agentic Search",
+      "Aravind Srinivas"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Agents & Autonomy",
+    "raw": "ai-startup-school/raw/Aravind_Srinivas_Perplexity_s_Race_to_Build_Agentic_Search__2jOnoTEk-xA.txt",
+    "speaker": "Aravind Srinivas (Perplexity CEO)",
+    "youtube": "https://www.youtube.com/watch?v=2jOnoTEk-xA"
+  },
+  "sources/amjad-masad-replit.md": {
+    "title": "The Future of Software Creation with Replit CEO Amjad Masad",
+    "link": "amjad-masad-replit",
+    "summary": "Replit's vision for AI-native software creation, agent platform, accessibility of coding",
+    "aliases": [
+      "Amjad Masad Replit",
+      "Amjad Masad"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Coding Tools",
+    "raw": "ai-startup-school/raw/The_Future_of_Software_Creation_with_Replit_CEO_Amjad_Masad__lWmDiDGsLK4.txt",
+    "speaker": "Amjad Masad (Replit CEO)",
+    "youtube": "https://www.youtube.com/watch?v=lWmDiDGsLK4"
+  },
+  "sources/chelsea-finn-robots.md": {
+    "title": "Chelsea Finn: Building Robots That Can Do Anything",
+    "link": "chelsea-finn-robots",
+    "summary": "Foundation models for robotics, pre-training + post-training recipe, data diversity thesis",
+    "aliases": [
+      "Chelsea Finn Robots",
+      "Chelsea Finn"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Robotics",
+    "raw": "ai-startup-school/raw/Chelsea_Finn_Building_Robots_That_Can_Do_Anything__a8-QsBHoH94.txt",
+    "speaker": "Chelsea Finn (Stanford, Physical Intelligence)",
+    "youtube": "https://www.youtube.com/watch?v=a8-QsBHoH94"
+  },
+  "sources/aaron-levie-startups-win.md": {
+    "title": "Aaron Levie: Why Startups Win In The AI Era",
+    "link": "aaron-levie-startups-win",
+    "summary": "Enterprise AI adoption, unstructured data, consumption pricing, incumbents' innovator's dilemma",
+    "aliases": [
+      "Aaron Levie Startups Win",
+      "Aaron Levie"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy",
+    "raw": "ai-startup-school/raw/Aaron_Levie_Why_Startups_Win_In_The_AI_Era__uqc_vt95GJg.txt",
+    "speaker": "Aaron Levie (Box CEO)",
+    "youtube": "https://www.youtube.com/watch?v=uqc_vt95GJg"
+  },
+  "sources/jared-kaplan-scaling.md": {
+    "title": "Jared Kaplan: Scaling and the Road to Human-Level AI",
+    "link": "jared-kaplan-scaling",
+    "summary": "Scaling laws origin story, capability trajectories, Anthropic's research roadmap to AGI",
+    "aliases": [
+      "Jared Kaplan Scaling",
+      "Jared Kaplan"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models",
+    "raw": "ai-startup-school/raw/Scaling_and_the_Road_to_Human-Level_AI_Anthropic_Co-founder_Jared_Kaplan__p8Jx4qvDoSo.txt",
+    "speaker": "Jared Kaplan (Anthropic co-founder)",
+    "youtube": "https://www.youtube.com/watch?v=p8Jx4qvDoSo"
+  },
+  "sources/truell-building-cursor.md": {
+    "title": "Michael Truell: Building Cursor At 23, Taking On GitHub Copilot",
+    "link": "truell-building-cursor",
+    "summary": "Cursor's AI-native editor thesis, competing with Copilot, small-team discipline, product-first growth",
+    "aliases": [
+      "Truell Building Cursor",
+      "Michael Truell"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Coding Tools",
+    "raw": "ai-startup-school/raw/Michael_Truell_Building_Cursor_At_23_Taking_On_GitHub_Copilot_Advice_To_Engineering_Studen__TrXi3naD6Og.txt",
+    "speaker": "Michael Truell (Cursor / Anysphere co-founder)",
+    "youtube": "https://www.youtube.com/watch?v=TrXi3naD6Og"
+  },
+  "sources/ask-before-ai-startup.md": {
+    "title": "Ask These Questions Before Starting An AI Startup",
+    "link": "ask-before-ai-startup",
+    "summary": "Defensibility, trust, alignment, neutrality, and business-model viability in a post-AGI world",
+    "aliases": [
+      "Ask Before AI Startup"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy",
+    "raw": "ai-startup-school/raw/Ask_These_Questions_Before_Starting_An_AI_Startup__DJjZzzPANBY.txt",
+    "speaker": "Jordan Cochran (Anthropic)",
+    "youtube": "https://www.youtube.com/watch?v=DJjZzzPANBY"
+  },
+  "sources/jumper-scientific-discovery.md": {
+    "title": "John Jumper: AI is Revolutionizing Scientific Discovery",
+    "link": "jumper-scientific-discovery",
+    "summary": "AlphaFold, Nobel-winning protein structure work, AI as a tool for scientific acceleration",
+    "aliases": [
+      "Jumper Scientific Discovery",
+      "John Jumper"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Research Science",
+    "raw": "ai-startup-school/raw/Nobel_Laureate_John_Jumper_AI_is_Revolutionizing_Scientific_Discovery__2Yguz5U-Nic.txt",
+    "speaker": "John Jumper (Google DeepMind, Nobel Laureate)",
+    "youtube": "https://www.youtube.com/watch?v=2Yguz5U-Nic"
+  },
+  "sources/dylan-field-figma.md": {
+    "title": "Dylan Field: Scaling Figma and the Future of Design",
+    "link": "dylan-field-figma",
+    "summary": "Figma's journey, collaborative design, AI's impact on design workflows and roles",
+    "aliases": [
+      "Dylan Field Figma",
+      "Dylan Field"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy",
+    "raw": "ai-startup-school/raw/Dylan_Field_Scaling_Figma_and_the_Future_of_Design__-7Qz7tSTfUU.txt",
+    "speaker": "Dylan Field (Figma CEO)",
+    "youtube": "https://www.youtube.com/watch?v=-7Qz7tSTfUU"
+  },
+  "sources/hiring-first-engineers-aes.md": {
+    "title": "The Startup Playbook for Hiring Your First Engineers and AEs",
+    "link": "hiring-first-engineers-aes",
+    "summary": "When and how to make the first engineering and sales hires; sourcing, interviewing, closing",
+    "aliases": [
+      "Hiring First Engineers AEs"
+    ],
+    "topic": "People & Ops",
+    "subtopic": "Hiring",
+    "raw": "startup-school/raw/The_Startup_Playbook_for_Hiring_Your_First_Engineers_and_AEs__i_PjjXKNpA4.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=i_PjjXKNpA4"
+  },
+  "sources/sales-playbook.md": {
+    "title": "The Sales Playbook For Founders",
+    "link": "sales-playbook",
+    "summary": "Design partnerships \u2192 paid pilots \u2192 contracts; value equation, founder-led sales mechanics",
+    "aliases": [
+      "Sales Playbook"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Sales",
+    "raw": "startup-school/raw/The_Sales_Playbook_For_Founders_Startup_School__DH7REvnQ1y4.txt",
+    "speaker": "Dalton Caldwell (YC)",
+    "youtube": "https://www.youtube.com/watch?v=DH7REvnQ1y4"
+  },
+  "sources/src-vibe-coding.md": {
+    "title": "How To Get The Most Out Of Vibe Coding",
+    "link": "src-vibe-coding",
+    "summary": "Tactical vibe-coding playbook: planning, test-first, git discipline, model switching",
+    "aliases": [
+      "How To Get The Most Out Of Vibe Coding",
+      "Vibe Coding Talk"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Coding Tools",
+    "raw": "startup-school/raw/How_To_Get_The_Most_Out_Of_Vibe_Coding_Startup_School__BJjsfNO5JTo.txt",
+    "speaker": "Tom Goldstein (YC)",
+    "youtube": "https://www.youtube.com/watch?v=BJjsfNO5JTo"
+  },
+  "sources/dev-tools-company.md": {
+    "title": "How To Start A Dev Tools Company",
+    "link": "dev-tools-company",
+    "summary": "Dev tools GTM: founder-dev credibility, runtime vs build-time, open-source strategy, bottom-up + top-down",
+    "aliases": [
+      "Dev Tools Company",
+      "How To Start A Dev Tools Company"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Dev Tools GTM",
+    "raw": "startup-school/raw/How_To_Start_A_Dev_Tools_Company_Startup_School__z1aKRhRnVNk.txt",
+    "speaker": "Nicolas Dessaigne (YC, ex-Algolia)",
+    "youtube": "https://www.youtube.com/watch?v=z1aKRhRnVNk"
+  },
+  "sources/key-startup-terms.md": {
+    "title": "Starting A Company? The Key Terms You Should Know",
+    "link": "key-startup-terms",
+    "summary": "Glossary of founder vocabulary: SAFE, valuation cap, dilution, preference, option pool",
+    "aliases": [
+      "Key Startup Terms"
+    ],
+    "topic": "Fundraising",
+    "subtopic": "Terms",
+    "raw": "startup-school/raw/Starting_A_Company_The_Key_Terms_You_Should_Know_Startup_School__wH3TKpALlw4.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=wH3TKpALlw4"
+  },
+  "sources/finding-cofounder.md": {
+    "title": "How To Find A Co-Founder",
+    "link": "finding-cofounder",
+    "summary": "Where to look, what to look for, common failure patterns in co-founder search",
+    "aliases": [
+      "Finding Cofounder",
+      "How To Find A Co-Founder"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Co-Founder",
+    "raw": "startup-school/raw/How_To_Find_A_Co-Founder_Startup_School__Fk9BCr5pLTU.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=Fk9BCr5pLTU"
+  },
+  "sources/src-cold-email.md": {
+    "title": "How To Convert Customers With Cold Emails",
+    "link": "src-cold-email",
+    "summary": "Writing cold emails that convert: targeting, subject lines, value-first, follow-up cadence",
+    "aliases": [
+      "How To Convert Customers With Cold Emails",
+      "Cold Email Talk"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Cold Email",
+    "raw": "startup-school/raw/How_To_Convert_Customers_With_Cold_Emails_Startup_School__7Kh_fpxP1yY.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=7Kh_fpxP1yY"
+  },
+  "sources/keeping-users.md": {
+    "title": "How To Keep Your Users",
+    "link": "keeping-users",
+    "summary": "Retention mechanics, habits, core-action frequency, leading indicators",
+    "aliases": [
+      "Keeping Users"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "Retention",
+    "raw": "startup-school/raw/How_To_Keep_Your_Users_Startup_School__VNxBZ7ka5J0.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=VNxBZ7ka5J0"
+  },
+  "sources/cofounder-equity-mistakes.md": {
+    "title": "Co-Founder Equity Mistakes to Avoid",
+    "link": "cofounder-equity-mistakes",
+    "summary": "Common equity-split errors: unequal splits, vesting mistakes, un-written agreements",
+    "aliases": [
+      "Co-Founder Equity Mistakes"
+    ],
+    "topic": "People & Ops",
+    "subtopic": "Equity",
+    "raw": "startup-school/raw/Co-Founder_Equity_Mistakes_to_Avoid_Startup_School__DISocTmEwiI.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=DISocTmEwiI"
+  },
+  "sources/src-b2b-pricing.md": {
+    "title": "How To Price For B2B",
+    "link": "src-b2b-pricing",
+    "summary": "B2B pricing playbook: seat vs usage vs value, discovery, pricing experimentation",
+    "aliases": [
+      "How To Price For B2B",
+      "B2B Pricing Talk"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Pricing",
+    "raw": "startup-school/raw/How_To_Price_For_B2B_Startup_School__4hjiRmgmHiU.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=4hjiRmgmHiU"
+  },
+  "sources/src-enterprise-sales.md": {
+    "title": "Enterprise Sales",
+    "link": "src-enterprise-sales",
+    "summary": "Selling into large enterprises: procurement, security review, champion dynamics, contract structure",
+    "aliases": [
+      "Enterprise Sales Talk"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Enterprise",
+    "raw": "startup-school/raw/Enterprise_Sales_Startup_School__0fKYVl12VTA.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=0fKYVl12VTA"
+  },
+  "sources/src-consumer-metrics.md": {
+    "title": "Consumer Startup Metrics",
+    "link": "src-consumer-metrics",
+    "summary": "DAU/MAU, retention curves, virality, LTV for consumer products",
+    "aliases": [
+      "Consumer Startup Metrics",
+      "Consumer Metrics Talk"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "Consumer Metrics",
+    "raw": "startup-school/raw/Consumer_Startup_Metrics_Startup_School__fdD4y4Civp4.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=fdD4y4Civp4"
+  },
+  "sources/src-b2b-metrics.md": {
+    "title": "B2B Startup Metrics",
+    "link": "src-b2b-metrics",
+    "summary": "ARR, net retention, CAC payback, pipeline coverage, burn multiple for B2B",
+    "aliases": [
+      "B2B Startup Metrics",
+      "B2B Metrics Talk"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "B2B Metrics",
+    "raw": "startup-school/raw/B2B_Startup_Metrics_Startup_School___mKeVGSqQac.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=_mKeVGSqQac"
+  },
+  "sources/setting-kpis-goals.md": {
+    "title": "Setting KPIs and Goals",
+    "link": "setting-kpis-goals",
+    "summary": "Picking the one metric that matters; weekly growth targets; focus discipline",
+    "aliases": [
+      "Setting KPIs And Goals"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "KPIs",
+    "raw": "startup-school/raw/Setting_KPIs_and_Goals_Startup_School__6DTK9yDP6p0.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=6DTK9yDP6p0"
+  },
+  "sources/yc-application-advice.md": {
+    "title": "How to Apply And Succeed at Y Combinator",
+    "link": "yc-application-advice",
+    "summary": "What YC looks for in an application, how to write it, how to interview",
+    "aliases": [
+      "YC Application Advice",
+      "Apply And Succeed At Y Combinator"
+    ],
+    "topic": "Fundraising",
+    "subtopic": "YC Application",
+    "raw": "startup-school/raw/How_to_Apply_And_Succeed_at_Y_Combinator_Startup_School__B5tU2447OK8.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=B5tU2447OK8"
+  },
+  "sources/technical-founder-tips.md": {
+    "title": "Tips For Technical Startup Founders",
+    "link": "technical-founder-tips",
+    "summary": "Advice for engineer-founders: avoid over-engineering, talk to users, ship fast",
+    "aliases": [
+      "Technical Founder Tips"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Founder Psychology",
+    "raw": "startup-school/raw/Tips_For_Technical_Startup_Founders_Startup_School__rP7bpYsfa6Q.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=rP7bpYsfa6Q"
+  },
+  "sources/fundraising-basics.md": {
+    "title": "How Startup Fundraising Works",
+    "link": "fundraising-basics",
+    "summary": "Rounds, investors, SAFEs, valuation, how much to raise, when to raise",
+    "aliases": [
+      "How Startup Fundraising Works",
+      "Fundraising Basics"
+    ],
+    "topic": "Fundraising",
+    "subtopic": "Terms",
+    "raw": "startup-school/raw/How_Startup_Fundraising_Works_Startup_School__zBUhQPPS9AY.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=zBUhQPPS9AY"
+  },
+  "sources/how-to-build-mvp.md": {
+    "title": "How to Build An MVP",
+    "link": "how-to-build-mvp",
+    "summary": "Scope ruthlessly, ship in weeks not months, one-user tests, measurable learning per release",
+    "aliases": [
+      "How To Build An MVP"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "MVP",
+    "raw": "startup-school/raw/How_to_Build_An_MVP_Startup_School__QRZ_l7cVzzU.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=QRZ_l7cVzzU"
+  },
+  "sources/launching-startup.md": {
+    "title": "The Best Way To Launch Your Startup",
+    "link": "launching-startup",
+    "summary": "Launching early and often, distribution channels (HN/PH/Twitter), framing, press, multiple launches",
+    "aliases": [
+      "The Best Way To Launch Your Startup",
+      "Launching Startup"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Launching",
+    "raw": "startup-school/raw/The_Best_Way_To_Launch_Your_Startup_Startup_School__u36A-YTxiOw.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=u36A-YTxiOw"
+  },
+  "sources/cofounder-relationships.md": {
+    "title": "Keys To Successful Co-Founder Relationships",
+    "link": "cofounder-relationships",
+    "summary": "Communication patterns, conflict resolution, founder-CEO roles, when partnerships break",
+    "aliases": [
+      "Cofounder Relationships",
+      "Keys To Successful Co-Founder Relationships"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Co-Founder",
+    "raw": "startup-school/raw/Keys_To_Successful_Co-Founder_Relationships_Startup_School__A4SLDQDXdp0.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=A4SLDQDXdp0"
+  },
+  "sources/getting-first-customers.md": {
+    "title": "How to Get Your First Customers",
+    "link": "getting-first-customers",
+    "summary": "First 10 customers tactics: network outreach, founder hustle, unscalable service, reference chains",
+    "aliases": [
+      "Getting First Customers",
+      "How To Get Your First Customers"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "First Customers",
+    "raw": "startup-school/raw/How_to_Get_Your_First_Customers_Startup_School__hyYCn_kAngI.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=hyYCn_kAngI"
+  },
+  "sources/business-models-pricing.md": {
+    "title": "Startup Business Models and Pricing",
+    "link": "business-models-pricing",
+    "summary": "Business-model taxonomy (SaaS, marketplace, usage, transactional), pricing structures and traps",
+    "aliases": [
+      "Startup Business Models And Pricing"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Pricing",
+    "raw": "startup-school/raw/Startup_Business_Models_and_Pricing_Startup_School__oWZbWzAyHAE.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=oWZbWzAyHAE"
+  },
+  "sources/talking-to-users.md": {
+    "title": "How To Talk To Users",
+    "link": "talking-to-users",
+    "summary": "User-interview craft: open questions, past-behavior focus, avoiding pitch leakage",
+    "aliases": [
+      "How To Talk To Users",
+      "Talking To Users"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "User Research",
+    "raw": "startup-school/raw/How_To_Talk_To_Users_Startup_School__z1iF1c8w5Lg.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=z1iF1c8w5Lg"
+  },
+  "sources/evaluating-startup-ideas.md": {
+    "title": "How to Get and Evaluate Startup Ideas",
+    "link": "evaluating-startup-ideas",
+    "summary": "Founder-market fit, tar-pit ideas, tech/behavior shifts, idea quality dimensions",
+    "aliases": [
+      "Evaluating Startup Ideas",
+      "How To Get And Evaluate Startup Ideas"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Ideas & Evaluation",
+    "raw": "startup-school/raw/How_to_Get_and_Evaluate_Startup_Ideas_Startup_School__Th8JoIan4dg.txt",
+    "speaker": "Jared Friedman (YC)",
+    "youtube": "https://www.youtube.com/watch?v=Th8JoIan4dg"
+  },
+  "sources/should-you-start-startup.md": {
+    "title": "Should You Start A Startup?",
+    "link": "should-you-start-startup",
+    "summary": "Honest framing of the founder path: who should do it, emotional reality, opportunity cost",
+    "aliases": [
+      "Should You Start A Startup"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Founder Psychology",
+    "raw": "startup-school/raw/Should_You_Start_A_Startup_Startup_School__BUE-icVYRFU.txt",
+    "speaker": "YC partner lecture",
+    "youtube": "https://www.youtube.com/watch?v=BUE-icVYRFU"
+  },
+  "entities/openai.md": {
+    "title": "OpenAI",
+    "link": "openai",
+    "summary": "AI lab behind GPT series and ChatGPT; referenced across most AI-era talks as the canonical incumbent",
+    "aliases": [
+      "OpenAI"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models"
+  },
+  "entities/anthropic.md": {
+    "title": "Anthropic",
+    "link": "anthropic",
+    "summary": "AI lab behind Claude; safety-first thesis; co-founded by Jared Kaplan, Dario & Daniela Amodei",
+    "aliases": [
+      "Anthropic"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models"
+  },
+  "entities/claude.md": {
+    "title": "Claude",
+    "link": "claude",
+    "summary": "Anthropic's LLM family; cited across talks as a coding-tool backend and a ChatGPT alternative",
+    "aliases": [
+      "Claude"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models"
+  },
+  "entities/chatgpt.md": {
+    "title": "ChatGPT",
+    "link": "chatgpt",
+    "summary": "OpenAI consumer product; the product launch that defined the current AI era",
+    "aliases": [
+      "ChatGPT"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "entities/cursor.md": {
+    "title": "Cursor",
+    "link": "cursor",
+    "summary": "AI-native code editor (fork of VS Code); canonical AI-native dev-tool success story",
+    "aliases": [
+      "Cursor",
+      "Anysphere"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Coding Tools"
+  },
+  "entities/perplexity.md": {
+    "title": "Perplexity",
+    "link": "perplexity",
+    "summary": "Agentic search engine; startup competing with Google on speed, accuracy, and brand",
+    "aliases": [
+      "Perplexity"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Agents & Autonomy"
+  },
+  "entities/github-copilot.md": {
+    "title": "GitHub Copilot",
+    "link": "github-copilot",
+    "summary": "First mass-adopted AI coding assistant; baseline Cursor and other tools are measured against",
+    "aliases": [
+      "GitHub Copilot",
+      "Copilot"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Coding Tools"
+  },
+  "entities/figma.md": {
+    "title": "Figma",
+    "link": "figma",
+    "summary": "Collaborative design platform; frequently cited founder-success example across YC talks",
+    "aliases": [
+      "Figma"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "entities/replit.md": {
+    "title": "Replit",
+    "link": "replit",
+    "summary": "Browser-based coding + agent platform; Amjad Masad's AI-native software-creation thesis",
+    "aliases": [
+      "Replit"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Coding Tools"
+  },
+  "entities/stripe.md": {
+    "title": "Stripe",
+    "link": "stripe",
+    "summary": "Payments infra company; recurring example of founder-led sales + developer-first GTM done right",
+    "aliases": [
+      "Stripe"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Dev Tools GTM"
+  },
+  "entities/google-deepmind.md": {
+    "title": "Google DeepMind",
+    "link": "google-deepmind",
+    "summary": "Google's AI division; home of Gemini, AlphaFold; frequent foil for startup competitive dynamics",
+    "aliases": [
+      "Google DeepMind",
+      "DeepMind",
+      "Google AI"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models"
+  },
+  "entities/microsoft.md": {
+    "title": "Microsoft",
+    "link": "microsoft",
+    "summary": "Hyperscaler + OpenAI backer; Satya Nadella's enterprise-AI platform strategy",
+    "aliases": [
+      "Microsoft"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Infra & Compute"
+  },
+  "entities/tesla.md": {
+    "title": "Tesla",
+    "link": "tesla",
+    "summary": "Musk's EV + autonomy company; background context for Karpathy and Chelsea Finn",
+    "aliases": [
+      "Tesla"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Robotics"
+  },
+  "entities/y-combinator.md": {
+    "title": "Y Combinator",
+    "link": "y-combinator",
+    "summary": "The accelerator producing this corpus; referenced across every Startup School lecture",
+    "aliases": [
+      "Y Combinator",
+      "YC"
+    ],
+    "topic": "Fundraising",
+    "subtopic": "YC Application"
+  },
+  "entities/box.md": {
+    "title": "Box",
+    "link": "box",
+    "summary": "Enterprise content platform; Aaron Levie's company; case study in enterprise AI adoption",
+    "aliases": [
+      "Box"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "entities/vercel.md": {
+    "title": "Vercel",
+    "link": "vercel",
+    "summary": "Frontend cloud + AI app platform; recurring dev-tool reference in AI-era talks",
+    "aliases": [
+      "Vercel"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Dev Tools GTM"
+  },
+  "entities/physical-intelligence.md": {
+    "title": "Physical Intelligence",
+    "link": "physical-intelligence",
+    "summary": "Robotics foundation-model startup co-founded by Chelsea Finn; canonical robotics-AI example",
+    "aliases": [
+      "Physical Intelligence"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Robotics"
+  },
+  "entities/karpathy.md": {
+    "title": "Andrej Karpathy",
+    "link": "karpathy",
+    "summary": "Founding OpenAI member, ex-Tesla AI director; author of Software 1.0/2.0/3.0 framing",
+    "aliases": [
+      "Andrej Karpathy",
+      "Karpathy"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "entities/altman.md": {
+    "title": "Sam Altman",
+    "link": "altman",
+    "summary": "OpenAI CEO; ex-YC president; referenced across talks as the industry's dominant voice",
+    "aliases": [
+      "Sam Altman",
+      "Altman"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "entities/paul-graham.md": {
+    "title": "Paul Graham",
+    "link": "paul-graham",
+    "summary": "YC co-founder; essays and frameworks underpin Startup School lectures (make something people want, etc.)",
+    "aliases": [
+      "Paul Graham",
+      "PG"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Founder Psychology"
+  },
+  "concepts/vibe-coding.md": {
+    "title": "Vibe Coding",
+    "link": "vibe-coding",
+    "summary": "Prompt-driven software development; treating the LLM as the programming language itself",
+    "aliases": [
+      "Vibe Coding"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Coding Tools"
+  },
+  "concepts/cold-email.md": {
+    "title": "Cold Email",
+    "link": "cold-email",
+    "summary": "Outbound outreach playbook for early-stage founders: targeting, subject lines, value-first",
+    "aliases": [
+      "Cold Email"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Cold Email"
+  },
+  "concepts/b2b-pricing.md": {
+    "title": "B2B Pricing",
+    "link": "b2b-pricing",
+    "summary": "Pricing structures for B2B: seat vs usage vs value; discovery and experimentation patterns",
+    "aliases": [
+      "B2B Pricing"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Pricing"
+  },
+  "concepts/enterprise-sales.md": {
+    "title": "Enterprise Sales",
+    "link": "enterprise-sales",
+    "summary": "Motion for selling to large enterprises: champions, procurement, security review, contract structure",
+    "aliases": [
+      "Enterprise Sales"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Enterprise"
+  },
+  "concepts/consumer-metrics.md": {
+    "title": "Consumer Metrics",
+    "link": "consumer-metrics",
+    "summary": "Metrics suite for consumer startups: DAU/MAU, retention curves, virality, LTV",
+    "aliases": [
+      "Consumer Metrics"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "Consumer Metrics"
+  },
+  "concepts/b2b-metrics.md": {
+    "title": "B2B Metrics",
+    "link": "b2b-metrics",
+    "summary": "Metrics suite for B2B: ARR, net retention, CAC payback, pipeline coverage, burn multiple",
+    "aliases": [
+      "B2B Metrics"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "B2B Metrics"
+  },
+  "concepts/founder-led-sales.md": {
+    "title": "Founder-Led Sales",
+    "link": "founder-led-sales",
+    "summary": "Founders own the sales process early; they are the best closers and the fastest feedback loop",
+    "aliases": [
+      "Founder-Led Sales",
+      "Founder Led Sales"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Sales"
+  },
+  "concepts/agentic-search.md": {
+    "title": "Agentic Search",
+    "link": "agentic-search",
+    "summary": "Search as multi-step agent task: planning, tool use, browsing, verification",
+    "aliases": [
+      "Agentic Search"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Agents & Autonomy"
+  },
+  "concepts/software-30.md": {
+    "title": "Software 3.0",
+    "link": "software-30",
+    "summary": "Karpathy's framing: code (1.0) \u2192 neural weights (2.0) \u2192 prompts (3.0) as the new programming layer",
+    "aliases": [
+      "Software 3.0",
+      "Software 1.0 2.0 3.0"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "concepts/partial-autonomy.md": {
+    "title": "Partial Autonomy",
+    "link": "partial-autonomy",
+    "summary": "Human-in-the-loop designs where the 'autonomy slider' is tunable; preferred over full-autonomy agents",
+    "aliases": [
+      "Partial Autonomy",
+      "Autonomy Slider"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Agents & Autonomy"
+  },
+  "concepts/founder-market-fit.md": {
+    "title": "Founder-Market Fit",
+    "link": "founder-market-fit",
+    "summary": "Match between founders' skills/obsessions and the market they attack; strong predictor of outcome",
+    "aliases": [
+      "Founder-Market Fit",
+      "Founder Market Fit"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Ideas & Evaluation"
+  },
+  "concepts/ai-native-products.md": {
+    "title": "AI-Native Products",
+    "link": "ai-native-products",
+    "summary": "Products designed around LLM capabilities from day one, not retrofitted onto legacy UIs",
+    "aliases": [
+      "AI-Native Products",
+      "AI Native Products"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "concepts/scaling-laws.md": {
+    "title": "Scaling Laws",
+    "link": "scaling-laws",
+    "summary": "Empirical relationship between model capability, compute, data, and parameters; basis for AI roadmaps",
+    "aliases": [
+      "Scaling Laws"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models"
+  },
+  "concepts/evals-as-moat.md": {
+    "title": "Evals as Moat",
+    "link": "evals-as-moat",
+    "summary": "Proprietary evaluation suites as a durable competitive advantage in an era of commoditized models",
+    "aliases": [
+      "Evals As Moat"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "concepts/dev-tools-gtm.md": {
+    "title": "Dev Tools GTM",
+    "link": "dev-tools-gtm",
+    "summary": "Bottom-up developer adoption + top-down enterprise contracts; docs as product, engineer-led marketing",
+    "aliases": [
+      "Dev Tools GTM",
+      "Developer GTM"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Dev Tools GTM"
+  },
+  "concepts/innovators-dilemma.md": {
+    "title": "Innovator's Dilemma",
+    "link": "innovators-dilemma",
+    "summary": "Why incumbents can't respond to disruption; recurring frame for AI-era startup bets vs big tech",
+    "aliases": [
+      "Innovator's Dilemma",
+      "Innovators Dilemma"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "concepts/idea-evaluation.md": {
+    "title": "Idea Evaluation",
+    "link": "idea-evaluation",
+    "summary": "Frameworks for picking ideas: problem quality, tar-pit traps, emerging shifts, proxy validation",
+    "aliases": [
+      "Idea Evaluation"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Ideas & Evaluation"
+  },
+  "concepts/mvp-scoping.md": {
+    "title": "MVP Scoping",
+    "link": "mvp-scoping",
+    "summary": "Ruthless scope cuts, weeks-not-months build, one-user tests, measurable learning per release",
+    "aliases": [
+      "MVP Scoping",
+      "Minimum Viable Product"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "MVP"
+  },
+  "concepts/launching.md": {
+    "title": "Launching",
+    "link": "launching",
+    "summary": "Launch early, launch often; distribution via HN/Product Hunt/Twitter; launches as compound bets",
+    "aliases": [
+      "Launching"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Launching"
+  },
+  "concepts/user-research.md": {
+    "title": "User Research",
+    "link": "user-research",
+    "summary": "Talking to users well: open questions, past-behavior focus, anti-pitch stance",
+    "aliases": [
+      "User Research",
+      "User Interviews"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "User Research"
+  },
+  "concepts/cofounder-equity.md": {
+    "title": "Co-Founder Equity",
+    "link": "cofounder-equity",
+    "summary": "Equity-split norms, vesting, cliff, founder-vs-founder fairness; common failure patterns",
+    "aliases": [
+      "Co-Founder Equity",
+      "Cofounder Equity"
+    ],
+    "topic": "People & Ops",
+    "subtopic": "Equity"
+  },
+  "concepts/yc-application.md": {
+    "title": "YC Application",
+    "link": "yc-application",
+    "summary": "What YC selects for: progress, team, idea clarity; interview mechanics; high-signal answers",
+    "aliases": [
+      "YC Application"
+    ],
+    "topic": "Fundraising",
+    "subtopic": "YC Application"
+  },
+  "concepts/safe-terms.md": {
+    "title": "SAFE Terms",
+    "link": "safe-terms",
+    "summary": "Pre-money/post-money SAFEs, valuation cap, discount, MFN; dilution math for founders",
+    "aliases": [
+      "SAFE Terms",
+      "SAFEs"
+    ],
+    "topic": "Fundraising",
+    "subtopic": "Terms"
+  },
+  "concepts/consumption-pricing.md": {
+    "title": "Consumption Pricing",
+    "link": "consumption-pricing",
+    "summary": "Usage-based billing model argued by Levie and others as the AI-era default vs per-seat SaaS",
+    "aliases": [
+      "Consumption Pricing",
+      "Usage-Based Pricing"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Pricing"
+  },
+  "concepts/do-things-that-dont-scale.md": {
+    "title": "Do Things That Don't Scale",
+    "link": "do-things-that-dont-scale",
+    "summary": "Paul Graham's doctrine: hand-crafted founder work in the early days \u2014 cited in 5+ Startup School talks",
+    "aliases": [
+      "Do Things That Don't Scale",
+      "Unscalable Work"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Founder Psychology"
+  },
+  "concepts/build-for-next-model.md": {
+    "title": "Build for the Next Model",
+    "link": "build-for-next-model",
+    "summary": "Design products assuming the next frontier model is 10x better; don't over-engineer for current limits",
+    "aliases": [
+      "Build For The Next Model",
+      "Frontier Building"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "concepts/test-time-compute.md": {
+    "title": "Test-Time Compute",
+    "link": "test-time-compute",
+    "summary": "Reasoning via inference-time search/thinking (e.g. o1); distinct scaling axis from pretraining",
+    "aliases": [
+      "Test-Time Compute",
+      "Reasoning Models",
+      "Inference Scaling"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models"
+  },
+  "concepts/value-equation.md": {
+    "title": "Value Equation",
+    "link": "value-equation",
+    "summary": "Quantified ROI framing for B2B sales and pricing: (value delivered / price paid) drives deal motion",
+    "aliases": [
+      "Value Equation"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Sales"
+  },
+  "concepts/magic-moment.md": {
+    "title": "Magic Moment",
+    "link": "magic-moment",
+    "summary": "Single user action that predicts retention (e.g. Facebook's 7 friends in 10 days); anchor for activation",
+    "aliases": [
+      "Magic Moment",
+      "Aha Moment"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "Retention"
+  },
+  "concepts/forward-deployed-engineer.md": {
+    "title": "Forward-Deployed Engineer",
+    "link": "forward-deployed-engineer",
+    "summary": "Embedded engineer who ships into a specific customer's environment; AI-era GTM motion pioneered by Palantir",
+    "aliases": [
+      "Forward-Deployed Engineer",
+      "FDE"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Enterprise"
+  },
+  "concepts/tar-pit-ideas.md": {
+    "title": "Tar-Pit Ideas",
+    "link": "tar-pit-ideas",
+    "summary": "Ideas that look attractive but trap founders: often consumer marketplaces, already-tried spaces",
+    "aliases": [
+      "Tar-Pit Ideas",
+      "Tarpit Ideas"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Ideas & Evaluation"
+  },
+  "concepts/spatial-intelligence.md": {
+    "title": "Spatial Intelligence",
+    "link": "spatial-intelligence",
+    "summary": "3D/embodied reasoning beyond language; Fei-Fei Li's World Labs thesis, echoed by robotics and embodied-AI work",
+    "aliases": [
+      "Spatial Intelligence",
+      "World Models"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Research Science"
+  },
+  "entities/musk.md": {
+    "title": "Elon Musk",
+    "link": "musk",
+    "summary": "Tesla, SpaceX, xAI founder; referenced across AI-era talks as first-principles operator and AGI builder",
+    "aliases": [
+      "Elon Musk",
+      "Musk"
+    ],
+    "topic": "AI Era",
+    "subtopic": "Scaling & Models"
+  },
+  "entities/paul-buchheit.md": {
+    "title": "Paul Buchheit",
+    "link": "paul-buchheit",
+    "summary": "Gmail creator, YC partner; quoted across Startup School for '90/10 solution' and 'few lovers > many likers'",
+    "aliases": [
+      "Paul Buchheit",
+      "PB"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Founder Psychology"
+  },
+  "entities/airbnb.md": {
+    "title": "Airbnb",
+    "link": "airbnb",
+    "summary": "YC-backed marketplace; canonical founder-grit case study cited across 8+ Startup School lectures",
+    "aliases": [
+      "Airbnb"
+    ],
+    "topic": "Founder Fundamentals",
+    "subtopic": "Launching"
+  },
+  "entities/doordash.md": {
+    "title": "DoorDash",
+    "link": "doordash",
+    "summary": "YC-backed logistics company; recurring example for hustle, unscalable work, and consumer GTM",
+    "aliases": [
+      "DoorDash"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Consumer"
+  },
+  "entities/jake-heller.md": {
+    "title": "Jake Heller",
+    "link": "jake-heller",
+    "summary": "Founder of Casetext/CoCounsel; sold to Thomson Reuters for $650M; AI legal assistant pioneer",
+    "aliases": [
+      "Jake Heller"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "entities/tom-blomfield.md": {
+    "title": "Tom Blomfield",
+    "link": "tom-blomfield",
+    "summary": "Monzo + GoCardless founder; YC partner; speaker/reference across multiple Startup School lectures",
+    "aliases": [
+      "Tom Blomfield"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Pricing"
+  },
+  "entities/monzo.md": {
+    "title": "Monzo",
+    "link": "monzo",
+    "summary": "UK challenger bank founded by Tom Blomfield; recurring consumer + B2B metrics case study",
+    "aliases": [
+      "Monzo"
+    ],
+    "topic": "Growth & Metrics",
+    "subtopic": "Consumer Metrics"
+  },
+  "analyses/ai-moats-debate.md": {
+    "title": "What Is a Moat in the AI Era?",
+    "link": "ai-moats-debate",
+    "summary": "7 speakers stake out positions on speed, brand, compounding product, consumption economics, trust, tacit knowledge, and platform distribution",
+    "aliases": [
+      "AI Moats Debate",
+      "What Is a Moat in the AI Era"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "analyses/build-for-next-model-debate.md": {
+    "title": "How Much Should You Bet on the Next Model?",
+    "link": "build-for-next-model-debate",
+    "summary": "Kaplan/Truell/Masad/Cochran 'plan for the endgame' vs Altman/Ng 'ship today, defend later'; Levie's 2-3 year window reconciles",
+    "aliases": [
+      "Build For The Next Model Debate",
+      "Temporal Hedging Debate"
+    ],
+    "topic": "AI Era",
+    "subtopic": "AI Product Strategy"
+  },
+  "analyses/founder-led-sales-vs-product-first.md": {
+    "title": "Founder-Led Sales vs Product-First Growth",
+    "link": "founder-led-sales-vs-product-first",
+    "summary": "Truell/Aravind/Ng 'product compounds, sales washes out' vs Sales Playbook/Dessaigne/Alstr\u00f6mer tactical funnel; Levie + Altman reconcile by market",
+    "aliases": [
+      "Founder-Led Sales vs Product-First Growth",
+      "Sales vs Product Debate"
+    ],
+    "topic": "Go-to-Market",
+    "subtopic": "Sales"
+  }
+}

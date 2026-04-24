@@ -1,0 +1,76 @@
+{
+  "$schema": "Manifest schema for LLM wiki ingestion. The lead agent generates .manifest.json following this structure. Phase 2 team agents read this file to get the valid link vocabulary; Phase 3 rebuilds index.md from these entries.",
+
+  "_entry_template": {
+    "<folder>/<filename>.md": {
+      "title": "Display name for index.md and the # heading",
+      "link": "filename-without-folder-or-extension (agents copy this verbatim into [[wikilinks]])",
+      "summary": "One-line description for index.md — max 120 chars. Written during manifest generation so consolidation never parses page content.",
+      "aliases": ["Title Case", "Other common reference names"],
+      "topic": "Topic from taxonomy in CLAUDE.md",
+      "subtopic": "Specific subtopic area",
+      "raw": "path/to/transcript.txt (source pages only, omit for entities/concepts/analyses)",
+      "speaker": "Speaker Name + affiliation (source pages only, optional)",
+      "youtube": "https://www.youtube.com/watch?v=... (source pages only, optional)"
+    }
+  },
+
+  "_rules": {
+    "filenames": "kebab-case, globally unique across all folders. Prefix source pages with src- if the base name would collide with a concept or entity (e.g. src-vibe-coding.md vs vibe-coding.md).",
+    "link_field": "Filename only. No folder prefix, no .md extension. Agents copy this into [[link]] verbatim; use [[link|Display Text]] when needed for clarity.",
+    "summary_field": "Max 120 chars. Written during manifest generation.",
+    "aliases_field": "Must include at least the Title Case version of the filename. Obsidian uses these to resolve [[wikilinks]].",
+    "topic_field": "Must match the taxonomy in CLAUDE.md. Reuse existing topics before creating new ones.",
+    "raw_field": "Relative path from project root (e.g. ai-startup-school/raw/Foo__abc.txt). Only on source pages."
+  },
+
+  "_folders": {
+    "sources/": "One summary per talk (42 total at first-pass)",
+    "entities/": "Speakers, companies, products, institutions that recur across ≥2 talks",
+    "concepts/": "Recurring ideas, frameworks, playbooks, theses that appear in ≥3 talks",
+    "analyses/": "Cross-talk comparisons, theme synthesis, answers to questions. Created on demand, not at first-pass."
+  },
+
+  "_consolidation": {
+    "index.md": "Built from manifest: group entries by folder, then by topic. Each line: - [[link|title]] — summary",
+    "log.md": "Append one entry per ingest/lint with timestamp, operation type, and page counts."
+  },
+
+  "_example": {
+    "sources/karpathy-software-3.md": {
+      "title": "Andrej Karpathy: Software Is Changing (Again)",
+      "link": "karpathy-software-3",
+      "summary": "Software 1.0/2.0/3.0 paradigm shift; LLMs as new OS; partial autonomy over full agents",
+      "aliases": ["Karpathy Software 3", "Software Is Changing Again"],
+      "topic": "AI Era",
+      "subtopic": "AI Product Strategy",
+      "raw": "ai-startup-school/raw/Andrej_Karpathy_Software_Is_Changing_Again__LCEmiRjPEtQ.txt",
+      "speaker": "Andrej Karpathy (ex-Tesla, ex-OpenAI)",
+      "youtube": "https://www.youtube.com/watch?v=LCEmiRjPEtQ"
+    },
+    "entities/cursor.md": {
+      "title": "Cursor",
+      "link": "cursor",
+      "summary": "AI-native code editor (fork of VS Code); canonical example of AI-native dev tool",
+      "aliases": ["Cursor"],
+      "topic": "AI Era",
+      "subtopic": "Coding Tools"
+    },
+    "concepts/vibe-coding.md": {
+      "title": "Vibe Coding",
+      "link": "vibe-coding",
+      "summary": "Prompt-driven software development; treating LLM as the programming language",
+      "aliases": ["Vibe Coding"],
+      "topic": "AI Era",
+      "subtopic": "Coding Tools"
+    },
+    "analyses/ai-moats-debate.md": {
+      "title": "What Is a Moat in the AI Era?",
+      "link": "ai-moats-debate",
+      "summary": "Cross-talk synthesis: 7 speakers on whether distribution, brand, evals, or speed is defensible",
+      "aliases": ["AI Moats Debate"],
+      "topic": "AI Era",
+      "subtopic": "AI Product Strategy"
+    }
+  }
+}
